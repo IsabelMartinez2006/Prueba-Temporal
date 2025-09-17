@@ -12,3 +12,11 @@ repos = [
     os.path.exists(os.path.join(git_dir, name, ".git"))
 ]
 
+#imprime en pantalla los repositorios encontrados
+if repos:
+    print("Found the following GitHub repositorio:")
+    for idx, repo in enumerate(repos, 1):
+        print(f"{idx}, {repo}")
+else:
+    print("No GitHub repositories found in C:\Users\Hp\Documents\Practica-redes ")
+    print("Please provide a GitHub repository URL ")
